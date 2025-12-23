@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport">
+    <title>ТОП-5 Крутых Трансформеров</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ТОП-5 САМЫХ КРУТЫХ ТРАНСФОРМЕРОВ</h1>
+            <p class="subtitle">рейтинг от истинного фаната транспоперов</p>
+        </header>
+
+        <main>
+            <!-- Мегатрон -->
+            <section class="transformer">
+                <h2>1. МЕГАТРОН</h2>
+                <img src="https://c.tenor.com/Q_YSqr24PsEAAAAd/tenor.gif" 
+                      
+                     class="transformer-img">
+                <p><strong>Почему крутой:</strong> Лидер десептиконов круто превращается в кибертронский звездолёт! Топ тело топ оружка плюс харизма</p>
+                <p><strong>Цитата:</strong> "Я — Мегатрон Сасите мои яица!"</p>
+                <div class="rating">Рейтинг крутости: 11/10</div>
+            </section>
+
+            <!-- Оптимус -->
+            <section class="transformer">
+                <h2>2. ОПТИМУС ПРАЙМ</h2>
+                <img src="https://media1.tenor.com/m/lBltq99dmssAAAAd/optimus-prime-griddy.gif" 
+                    
+                     class="transformer-img">
+                </strong> <p>тупой хуйлан</p>
+                
+                <div class="rating">Рейтинг крутости: 5/10</div>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2025 Топ транспоперов</p>
+        </footer>
+    </div>
+   </script>
+<audio id="bg-music" loop>
+    <source src="background.mp3/Monster.mp3" type="audio/mpeg">
+</audio>
+
+<div style="position: fixed; bottom: 20px; right: 20px; z-index: 1000;">
+    <button id="music-toggle" style="padding: 10px; background: #333; color: white; border: none; border-radius: 50%; font-size: 20px;">
+        🔇
+    </button>
+</div>
+
+<audio id="bg-music" loop>
+    <source src="background.mp3/Monster.mp3" type="audio/mpeg">
+</audio>
+
+<div style="position: fixed; bottom: 20px; right: 20px; z-index: 1000;">
+    <button id="music-toggle" style="padding: 10px; background: #333; color: white; border: none; border-radius: 50%; font-size: 20px;">
+        🔇
+    </button>
+</div>
+
+<script>
+    const audio = document.getElementById('bg-music');
+    const button = document.getElementById('music-toggle');
+    
+    
+    audio.volume = 0.1;
+    
+    console.log("Пытаемся запустить музыку...");
+    
+    // Пытаемся автозапуск сразу
+    audio.play().then(() => {
+        console.log("Успешно! Музыка играет автоматически");
+        button.textContent = '🔊';
+        button.title = "Музыка играет (кликните чтобы выключить)";
+    }).catch(error => {
+        console.log("Автозапуск заблокирован браузером. Ждём клика пользователя...");
+        button.textContent = '🔇';
+        button.title = "Кликните чтобы включить музыку";
+        
+        
+            document.body.appendChild(hint);
+            setTimeout(() => hint.remove(), 5000);
+        }, 1000);
+    
+    
+    // Клик по кнопке
+    button.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (audio.paused) {
+            audio.play();
+            button.textContent = '🔊';
+            button.title = "Музыка играет";
+        } else {
+            audio.pause();
+            button.textContent = '🔇';
+            button.title = "Музыка выключена";
+        }
+    });
+    
+    // Клик в любом месте страницы
+    document.addEventListener('click', function() {
+        if (audio.paused) {
+            audio.play().then(() => {
+                button.textContent = '🔊';
+            });
+        }
+    });
+</script>
+</body>
+
+
+
+</html>

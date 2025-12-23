@@ -1,0 +1,113 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0a0a1a;
+    color: white;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+
+.container {
+    max-width: 800px;
+    margin: 0 auto; 
+    background: rgba (30, 60, 150, 0.6)
+    border-radius: 15px;
+    padding: 30px;
+    border: 3px solid #080707d0;
+}
+
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #ffd700;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #ffd700;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #87ceeb;
+    font-style: italic;
+}
+
+
+.transformer {
+    background: rgba(30, 60, 150, 0.6);
+    border-radius: 15px;
+    padding: 25px;
+    margin: 30px auto;
+    text-align: center;
+    border: 3px solid #1e90ff; 
+    max-width: 700px;
+    
+    box-shadow: 
+        0 0 20px rgba(30, 144, 255, 0.5),  
+        0 8px 16px rgba(30, 60, 150, 0.6);    
+}
+
+
+.transformer h2 {
+    color: #ffd700;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+
+.transformer-img {
+    display: block; 
+    margin: 20px auto; 
+    width: 500px;
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid #ff4500;
+}
+
+
+.transformer p {
+    margin: 10px 0;
+    font-size: 1.1rem;
+}
+
+.rating {
+    background: #be1c10;
+    color: white;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 20px;
+    margin-top: 15px;
+    display: inline-block;
+}
+
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 2px solid #4169e1;
+    color: #87ceeb;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: 
+        
+        linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+        
+        url('file:///C:/Users/katak/OneDrive/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%20%D1%81%D1%82%D0%BE%D0%BB/(4k60fps)%20Megatron%20TLK%20scenepack.gif') 
+        center center / cover no-repeat fixed;
+    color: white;
+    min-height: 100vh;
+    padding: 20px;
